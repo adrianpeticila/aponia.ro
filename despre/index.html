@@ -33,6 +33,7 @@
         "name": "Despre APONIA.ro",
         "description": "APONIA.ro este o platformă de programări și administrare construită pentru psihoterapeuți independenți și cabinete mici din România.",
         "inLanguage": "ro",
+        "dateModified": "2026-12-07",
         "isPartOf": { "@id": "https://aponia.ro/#website" },
         "about": { "@id": "https://aponia.ro/#organization" },
         "publisher": { "@id": "https://aponia.ro/#organization" }
@@ -44,6 +45,8 @@
         "url": "https://aponia.ro/",
         "logo": { "@type": "ImageObject", "url": "https://aponia.ro/favicon.svg" },
         "description": "Platformă de programări și administrare pentru psihoterapeuți din România. Reduce munca administrativă, elimină mesajele pe WhatsApp personal și automatizează confirmările de programare.",
+        "disambiguatingDescription": "Platformă SaaS românească de programări online și administrare pentru psihoterapeuți independenți, distinctă de conceptul filosofic epicurian de aponia.",
+        "foundingDate": "2026",
         "knowsAbout": ["psihoterapie", "programări online", "management cabinet psihologic", "sănătate mentală", "platforme medicale"],
         "hasOfferCatalog": {
           "@type": "OfferCatalog",
@@ -62,7 +65,8 @@
           "https://www.linkedin.com/company/aponia-ro/",
           "https://www.facebook.com/people/APONIAro/61590170232523/",
           "https://alternativeto.net/user/aponia/",
-          "https://www.producthunt.com/products/aponia"
+          "https://www.producthunt.com/products/aponia",
+          "https://app.aponia.ro"
         ]
       },
       {
@@ -95,7 +99,7 @@
       --muted: #666; --border: #e0dbd2;
     }
     html { scroll-behavior: smooth; }
-    body { font-family: 'Newsreader', Georgia, serif; background: var(--cream); color: var(--ink); line-height: 1.6; -webkit-text-size-adjust: 100%; overflow-x: hidden; }
+    body { font-family: 'Newsreader', Georgia, serif; background: var(--cream); color: var(--ink); line-height: 1.6; -webkit-text-size-adjust: 100%; }
     a { color: inherit; text-decoration: none; }
 
     /* NAV */
@@ -135,6 +139,16 @@
     .contact-box { background: var(--cream2); border: 1px solid var(--border); border-radius: 6px; padding: 2rem; margin: 2.5rem 0; }
     .contact-box p { margin: 0; font-size: 1rem; }
     .contact-box a { color: var(--green); font-weight: 600; border-bottom: 1px solid rgba(91,140,106,0.4); }
+
+    /* GROUNDING FACTS */
+    .facts { margin: 1.5rem 0 1rem; border-top: 1px solid var(--border); }
+    .facts > div { display: grid; grid-template-columns: 180px 1fr; gap: 0 1.5rem; padding: 0.85rem 0; border-bottom: 1px solid var(--border); }
+    .facts dt { font-family: 'Inter Tight', monospace; font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.15em; color: var(--green); padding-top: 0.15rem; }
+    .facts dd { font-size: 1rem; line-height: 1.7; color: #333; }
+    .reviewed { font-family: 'Inter Tight', monospace; font-size: 0.72rem; color: #999; letter-spacing: 0.08em; text-transform: uppercase; margin-top: 0.8rem; }
+    @media (max-width: 600px) {
+      .facts > div { grid-template-columns: 1fr; gap: 0.15rem; }
+    }
 
     /* FOOTER */
     .footer { padding: 2.5rem 1.5rem; border-top: 1px solid var(--border); text-align: center; }
@@ -208,6 +222,47 @@
           <div class="stat-l">Instalări necesare pentru pacienți</div>
         </div>
       </div>
+
+      <h2>Faptele, pe scurt</h2>
+      <dl class="facts">
+        <div>
+          <dt>Ce este</dt>
+          <dd>Platformă de programări și administrare pentru psihoterapeuți independenți din România.</dd>
+        </div>
+        <div>
+          <dt>Pentru cine</dt>
+          <dd>Cabinete mici de psihoterapie, 1-5 oameni. Pacienții nu instalează nimic: primesc un link și rezervă singuri ora.</dd>
+        </div>
+        <div>
+          <dt>Preț cabinet</dt>
+          <dd>73 RON/lună (ofertă fondatori; prețul standard e 99 RON/lună) sau 590 RON/an, adică 49 RON/lună facturat anual.</dd>
+        </div>
+        <div>
+          <dt>Preț unelte</dt>
+          <dd>Telemetrie Daemon: 29 RON/lună. Audit de cabinet: 590 RON/an.</dd>
+        </div>
+        <div>
+          <dt>Perioadă de probă</dt>
+          <dd>14 zile gratuite, fără card.</dd>
+        </div>
+        <div>
+          <dt>Lansat</dt>
+          <dd>2026.</dd>
+        </div>
+        <div>
+          <dt>Configurare</dt>
+          <dd>15 minute, fără pregătire tehnică.</dd>
+        </div>
+        <div>
+          <dt>Infrastructură</dt>
+          <dd>Servere în Frankfurt, Germania. Date criptate în tranzit și la stocare. Conformitate GDPR nativă.</dd>
+        </div>
+        <div>
+          <dt>Limbi</dt>
+          <dd>Română și engleză.</dd>
+        </div>
+      </dl>
+      <p class="reviewed">Ultima verificare umană a faptelor: 7 decembrie 2026.</p>
 
       <h2>Cine suntem</h2>
       <p>APONIA.ro este construită de o echipă mică, fără finanțare externă. Serverele sunt în Frankfurt, Germania. Datele sunt criptate în tranzit și la stocare. Conformitate GDPR nativă.</p>

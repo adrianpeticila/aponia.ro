@@ -65,10 +65,10 @@
       border: 3px solid var(--primary-light);
       border-top-color: var(--primary);
       border-radius: 50%;
-      animation: spin .8s linear infinite;
-      margin: 0 auto 16px;
+      animation: spin .8s linear infinite;      margin: 0 auto 16px;
     }
     @keyframes spin { to { transform: rotate(360deg); } }
+    @media (prefers-reduced-motion: reduce) { .spinner { animation: none; border-top-color: var(--primary-light); } }
     .state-icon { font-size: 48px; margin-bottom: 12px; }
     .state-title { font-size: 20px; font-weight: 700; margin-bottom: 8px; }
     .state-sub { color: var(--text-sec); font-size: 15px; line-height: 1.5; }
@@ -261,12 +261,12 @@
 <div class="container">
   <div id="loading"><div class="spinner"></div><p style="color:var(--text-sec);font-size:15px">Se încarcă...</p></div>
   <div id="error-state" style="display:none">
-    <div class="state-icon">😕</div>
+    <div class="state-icon"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="21" stroke="#D64545" stroke-width="3"/><path d="M17 17l14 14M31 17L17 31" stroke="#D64545" stroke-width="3" stroke-linecap="round"/></svg></div>
     <div class="state-title">Link invalid</div>
     <div class="state-sub">Acest link de programare nu există.<br>Contactează terapeutul tău pentru un link nou.</div>
   </div>
   <div id="success-state" style="display:none">
-    <div class="state-icon">🎉</div>
+    <div class="state-icon"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#E8F5E9"/><path d="M15 24.5l6 6 12-13" stroke="#2E7D32" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
     <div class="state-title">Programare confirmată!</div>
     <p class="state-sub" id="success-msg"></p>
   </div>
