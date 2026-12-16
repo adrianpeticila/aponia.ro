@@ -10,3 +10,7 @@ dist/
 verify_deploy.sh
 *_audit_v1.html
 workers/
+
+.env
+.env.*
+!.env.example
