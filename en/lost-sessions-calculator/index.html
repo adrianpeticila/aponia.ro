@@ -188,7 +188,7 @@
       .cta-block { padding: 2rem 1.25rem; }
     }
   </style>
-</head>
+<script src="/clarity.js" defer></script></head>
 <body>
 <header class="header" style="background:#ffffff;border-bottom:1px solid #e2ded4;width:100%;position:relative;z-index:1000;box-sizing:border-box;">
   <div style="max-width:1200px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;box-sizing:border-box;">
@@ -226,7 +226,7 @@
           <span class="c-val" id="sesiuni-val">3</span>
         </div>
         <p class="c-note">How many bookings never materialize in a typical week. Includes "I forgot", late cancellations, and reschedules that die on WhatsApp.</p>
-        <input type="range" id="sesiuni" min="1" max="10" step="1" value="3" aria-describedby="sesiuni-val">
+        <input type="range" id="sesiuni" min="1" max="10" step="1" value="3" aria-describedby="sesiuni-val" data-clarity-mask="true">
       </div>
       <div class="c-item">
         <div class="c-head">
@@ -234,7 +234,7 @@
           <span class="c-val" id="pret-val">250 RON</span>
         </div>
         <p class="c-note">What you charge, on average, for a 50-minute session.</p>
-        <input type="range" id="pret" min="100" max="500" step="10" value="250" aria-describedby="pret-val">
+        <input type="range" id="pret" min="100" max="500" step="10" value="250" aria-describedby="pret-val" data-clarity-mask="true">
       </div>
       <div class="c-item">
         <div class="c-head">
@@ -242,7 +242,7 @@
           <span class="c-val" id="sapt-val">46</span>
         </div>
         <p class="c-note">How many weeks per year you are actually available for sessions, minus holidays, vacations, sick days.</p>
-        <input type="range" id="sapt" min="30" max="52" step="1" value="46" aria-describedby="sapt-val">
+        <input type="range" id="sapt" min="30" max="52" step="1" value="46" aria-describedby="sapt-val" data-clarity-mask="true">
       </div>
     </div>
 

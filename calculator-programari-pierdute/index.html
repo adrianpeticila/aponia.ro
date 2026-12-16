@@ -193,7 +193,7 @@
       .cta-block { padding: 2rem 1.25rem; }
     }
   </style>
-</head>
+<script src="/clarity.js" defer></script></head>
 <body>
 <header class="aponia-header">
   <div class="aponia-header-inner">
@@ -257,7 +257,7 @@
           <span class="c-val" id="sesiuni-val">3</span>
         </div>
         <p class="c-note">Câte programări nu se mai concretizează într-o săptămână tipică. Include „am uitat", anulările târzii și reprogramările care mor pe WhatsApp.</p>
-        <input type="range" id="sesiuni" min="1" max="10" step="1" value="3" aria-describedby="sesiuni-val">
+        <input type="range" id="sesiuni" min="1" max="10" step="1" value="3" aria-describedby="sesiuni-val" data-clarity-mask="true">
       </div>
       <div class="c-item">
         <div class="c-head">
@@ -265,7 +265,7 @@
           <span class="c-val" id="pret-val">250 RON</span>
         </div>
         <p class="c-note">Cât încasezi, în medie, pentru o ședință de 50 de minute.</p>
-        <input type="range" id="pret" min="100" max="500" step="10" value="250" aria-describedby="pret-val">
+        <input type="range" id="pret" min="100" max="500" step="10" value="250" aria-describedby="pret-val" data-clarity-mask="true">
       </div>
       <div class="c-item">
         <div class="c-head">
@@ -273,7 +273,7 @@
           <span class="c-val" id="sapt-val">46</span>
         </div>
         <p class="c-note">Câte săptămâni pe an ești efectiv disponibil(ă) pentru ședințe, fără concediu, sărbători, boală.</p>
-        <input type="range" id="sapt" min="30" max="52" step="1" value="46" aria-describedby="sapt-val">
+        <input type="range" id="sapt" min="30" max="52" step="1" value="46" aria-describedby="sapt-val" data-clarity-mask="true">
       </div>
     </div>
 
