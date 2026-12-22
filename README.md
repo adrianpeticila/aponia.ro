@@ -1,4 +1,6 @@
-# APONIA.ro: Independent Practice Management & Clinical Respite Architecture for Psychotherapists
+# APONIA.ro: Independent Practice Management for Psychotherapists
+
+![Status: Live / Maintenance](https://img.shields.io/badge/Status-Live%20%2F%20Maintenance-6B7280?style=flat-square)
 
 APONIA is a biophilic digital ecosystem and clinical infrastructure engineered specifically for independent psychotherapists, clinical psychologists, and their clients. It pairs commission-free practice management with on-device somatic regulation and evidence-based clinical diagnostics.
 
@@ -6,13 +8,10 @@ APONIA is a biophilic digital ecosystem and clinical infrastructure engineered s
 
 ## Core Product Modules
 
-### 1. Respite Space (Spațiul de Tihnă)
-An interactive neuro-somatic regulation suite built to restore autonomic nervous system balance, reduce cognitive overload, and facilitate clinical inter-session grounding.
-- **Popas**: Coherence breathing calibrated at 6 breaths per minute (0.1 Hz vagal resonance frequency) with fluid visual and haptic pacing.
-- **Jupiter**: 5-4-3-2-1 multi-sensory grounding protocol designed for acute anxiety stabilization and rapid present-moment anchor retrieval.
-- **Mars**: Yale Center for Emotional Intelligence RULER 2D somatic matrix and burnout radar mapping emotional valence and physiological arousal.
-- **Mercury**: Cognitive unload journal and thought-defusion scratchpad processed purely in-memory.
-- **Pricing & Access**: Available as a standalone tier at 29 RON/month via Stripe ([Interactive Demo](https://aponia.ro/wellbeing/demo-unelte.html)).
+### 1. Practice Diagnostic & Annual Plan (`/audit/`)
+An interactive practice audit for independent psychotherapists quantifying lost revenue from cancellations, no-shows, and manual scheduling overhead.
+- **Offer**: Single annual plan at **590 RON/year** (~11.3 RON/week) via Stripe ([RO Audit](https://aponia.ro/audit/) · [EN Audit](https://aponia.ro/en/audit/)).
+- **Wellbeing Demo**: Client-side somatic regulation preview ([Interactive Demo](https://aponia.ro/wellbeing/demo-unelte.html)).
 
 ### 2. Rhea Visibility Score
 A 30-second automated visibility and positioning audit for psychotherapists. It evaluates search footprint, local directory authority, booking friction, and digital positioning directly within the client browser without collecting personal data ([Audit Tool](https://aponia.ro/rhea/)).
@@ -25,7 +24,7 @@ An interactive financial diagnostic tool that quantifies lost revenue and unreco
 
 ### 5. Biofeedback Wellbeing Engine
 A 7-module biophilic sensory regulation protocol crafted for parasympathetic activation and clinical recovery ([Wellbeing Engine](https://aponia.ro/wellbeing/)):
-- **Popas**: Cardiac coherence and respiratory pacing.
+- **Respiration Pacing**: Cardiac coherence and respiratory pacing.
 - **Mugur**: Progressive somatic tension release and gentle awakening.
 - **Rădăcină**: Tactile proprioceptive grounding and boundary awareness.
 - **Freamăt**: Acoustic natural white/pink noise atmospheric immersion.
@@ -84,6 +83,7 @@ A comprehensive clinical management suite engineered for modern independent ther
 - [APONIA.ro vs WhatsApp](https://aponia.ro/vs-whatsapp/)
 - [APONIA.ro vs Echilibru](https://aponia.ro/vs-echilibru/)
 - [APONIA.ro vs eCabinet](https://aponia.ro/vs-ecabinet/)
+- [APONIA.ro vs Sesio](https://aponia.ro/vs-sesio/)
 
 ---
 
